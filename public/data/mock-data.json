@@ -1,0 +1,271 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "Administrador Principal",
+      "email": "admin@condominio.com",
+      "rol": "admin",
+      "telefono": "+1234567890",
+      "fechaRegistro": "2024-01-15",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "nombre": "Gerente de Operaciones",
+      "email": "manager@condominio.com",
+      "rol": "manager",
+      "telefono": "+1234567891",
+      "fechaRegistro": "2024-01-20",
+      "activo": true
+    },
+    {
+      "id": "3",
+      "nombre": "Juan Pérez",
+      "email": "residente@condominio.com",
+      "rol": "resident",
+      "telefono": "+1234567892",
+      "fechaRegistro": "2024-02-01",
+      "activo": true
+    }
+  ],
+  "unidadesHabitacionales": [
+    {
+      "id": "1",
+      "numero": "101",
+      "torre": "A",
+      "propietario": "Juan Pérez",
+      "telefono": "+1234567892",
+      "email": "residente@condominio.com",
+      "metrosCuadrados": 85,
+      "habitaciones": 2,
+      "banos": 2,
+      "estacionamientos": 1,
+      "estado": "ocupada"
+    },
+    {
+      "id": "2",
+      "numero": "102",
+      "torre": "A",
+      "propietario": "María García",
+      "telefono": "+1234567893",
+      "email": "maria.garcia@email.com",
+      "metrosCuadrados": 95,
+      "habitaciones": 3,
+      "banos": 2,
+      "estacionamientos": 1,
+      "estado": "ocupada"
+    },
+    {
+      "id": "3",
+      "numero": "201",
+      "torre": "B",
+      "propietario": "Carlos López",
+      "telefono": "+1234567894",
+      "email": "carlos.lopez@email.com",
+      "metrosCuadrados": 110,
+      "habitaciones": 3,
+      "banos": 3,
+      "estacionamientos": 2,
+      "estado": "ocupada"
+    }
+  ],
+  "vehiculos": [
+    {
+      "id": "1",
+      "placa": "ABC123",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "color": "Blanco",
+      "propietario": "Juan Pérez",
+      "unidad": "101",
+      "tipo": "automovil",
+      "fechaRegistro": "2024-02-15"
+    },
+    {
+      "id": "2",
+      "placa": "XYZ789",
+      "marca": "Honda",
+      "modelo": "Civic",
+      "color": "Negro",
+      "propietario": "María García",
+      "unidad": "102",
+      "tipo": "automovil",
+      "fechaRegistro": "2024-02-20"
+    }
+  ],
+  "expensas": [
+    {
+      "id": "1",
+      "unidad": "101",
+      "mes": "2024-03",
+      "montoBase": 250.0,
+      "gastoComun": 180.0,
+      "fondoReserva": 70.0,
+      "servicios": 120.0,
+      "total": 620.0,
+      "fechaVencimiento": "2024-03-15",
+      "estado": "pagada",
+      "fechaPago": "2024-03-10"
+    },
+    {
+      "id": "2",
+      "unidad": "102",
+      "mes": "2024-03",
+      "montoBase": 280.0,
+      "gastoComun": 200.0,
+      "fondoReserva": 80.0,
+      "servicios": 140.0,
+      "total": 700.0,
+      "fechaVencimiento": "2024-03-15",
+      "estado": "pendiente"
+    }
+  ],
+  "multas": [
+    {
+      "id": "1",
+      "unidad": "101",
+      "concepto": "Ruido excesivo después de las 22:00",
+      "monto": 50.0,
+      "fecha": "2024-03-05",
+      "estado": "pendiente",
+      "descripcion": "Reportado por vecinos del piso superior"
+    },
+    {
+      "id": "2",
+      "unidad": "102",
+      "concepto": "Mascota sin correa en áreas comunes",
+      "monto": 30.0,
+      "fecha": "2024-03-08",
+      "estado": "pagada",
+      "fechaPago": "2024-03-12",
+      "descripcion": "Observado por personal de seguridad"
+    }
+  ],
+  "tareasMantenimiento": [
+    {
+      "id": "1",
+      "titulo": "Reparación de ascensor Torre A",
+      "descripcion": "El ascensor presenta fallas en el sistema de puertas",
+      "prioridad": "alta",
+      "estado": "en_progreso",
+      "fechaCreacion": "2024-03-01",
+      "fechaEstimada": "2024-03-15",
+      "responsable": "Técnico Especializado",
+      "costo": 1500.0
+    },
+    {
+      "id": "2",
+      "titulo": "Mantenimiento de jardines",
+      "descripcion": "Poda de árboles y mantenimiento de césped",
+      "prioridad": "media",
+      "estado": "pendiente",
+      "fechaCreacion": "2024-03-05",
+      "fechaEstimada": "2024-03-20",
+      "responsable": "Jardinero",
+      "costo": 300.0
+    }
+  ],
+  "avisos": [
+    {
+      "id": "1",
+      "titulo": "Corte de agua programado",
+      "contenido": "Se realizará mantenimiento en las tuberías principales el día 20 de marzo de 8:00 AM a 2:00 PM",
+      "fechaPublicacion": "2024-03-10",
+      "fechaVencimiento": "2024-03-20",
+      "prioridad": "alta",
+      "autor": "Administración"
+    },
+    {
+      "id": "2",
+      "titulo": "Nuevas normas de convivencia",
+      "contenido": "Se han actualizado las normas de convivencia. Favor revisar el documento adjunto.",
+      "fechaPublicacion": "2024-03-08",
+      "fechaVencimiento": "2024-04-08",
+      "prioridad": "media",
+      "autor": "Administración"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "subject": "Reunión de consorcio",
+      "sender": "Administración",
+      "recipient": "Juan Pérez",
+      "message": "Se convoca a reunión de consorcio para el próximo viernes 22 de marzo a las 19:00 horas.",
+      "date": "2024-03-15",
+      "status": "leído"
+    },
+    {
+      "id": 2,
+      "subject": "Recordatorio de pago",
+      "sender": "Administración",
+      "recipient": "María García",
+      "message": "Le recordamos que tiene pendiente el pago de las expensas del mes de marzo.",
+      "date": "2024-03-16",
+      "status": "no_leído"
+    },
+    {
+      "id": 3,
+      "subject": "Mantenimiento de ascensor",
+      "sender": "Administración",
+      "recipient": "Carlos López",
+      "message": "Informamos que el ascensor de la Torre B estará fuera de servicio el día de mañana por mantenimiento.",
+      "date": "2024-03-17",
+      "status": "leído"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Corte de agua programado",
+      "message": "Mañana habrá corte de agua de 8:00 AM a 2:00 PM por mantenimiento",
+      "type": "mantenimiento",
+      "priority": "alta",
+      "date": "2024-03-19"
+    },
+    {
+      "id": 2,
+      "title": "Pago de expensas vencido",
+      "message": "Recordatorio: Las expensas de marzo vencen hoy",
+      "type": "financiero",
+      "priority": "media",
+      "date": "2024-03-15"
+    },
+    {
+      "id": 3,
+      "title": "Nuevo reglamento",
+      "message": "Se ha publicado el nuevo reglamento de convivencia",
+      "type": "general",
+      "priority": "baja",
+      "date": "2024-03-10"
+    },
+    {
+      "id": 4,
+      "title": "Incidente de seguridad",
+      "message": "Se reportó un incidente menor en el estacionamiento",
+      "type": "seguridad",
+      "priority": "alta",
+      "date": "2024-03-18"
+    }
+  ],
+  "units": [
+    {
+      "id": "1",
+      "number": "101",
+      "owner": "Juan Pérez",
+      "tower": "A"
+    },
+    {
+      "id": "2",
+      "number": "102",
+      "owner": "María García",
+      "tower": "A"
+    },
+    {
+      "id": "3",
+      "number": "201",
+      "owner": "Carlos López",
+      "tower": "B"
+    }
+  ]
+}
